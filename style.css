@@ -138,8 +138,9 @@ footer.rodape {
 
 .hero-conteudo img {
   width: 100%;
-  max-height: clamp(220px, 38vh, 380px);
+  max-height: clamp(200px, 32vh, 320px);
   object-fit: cover;
+  object-position: center 15%;
   border-radius: 16px;
   display: block;
 }
